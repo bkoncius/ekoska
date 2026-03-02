@@ -1,0 +1,2 @@
+# ekoska
+nextjs webapp
